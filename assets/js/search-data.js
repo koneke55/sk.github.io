@@ -9,12 +9,12 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/sk.github.io/";
     },
-  },{id: "nav-research",
-          title: "research",
-          description: "PhD research profile for Sambou KONE at Alliance School of Computing, Bangalore (2026 to present), focusing on cyber-physical systems, embodied AI, multimodal intelligence, and autonomous systems.",
+  },{id: "nav-docs",
+          title: "docs",
+          description: "Research profile — cyber-physical systems, embodied AI, multimodal intelligence, edge and IoT, and autonomous systems.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/sk.github.io/phd/";
+            window.location.href = "/sk.github.io/docs/";
           },
         },{id: "nav-blog",
           title: "blog",
