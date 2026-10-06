@@ -82,36 +82,13 @@ latest_posts:
   </div>
   <div class="scholar-profile__copy">
     <p>I am <strong>Sambou KONE</strong>, a PhD Research Scholar in Computer Engineering at Alliance School of Computing, Bangalore. My research focuses on cyber-physical systems, embodied AI, and autonomous decision-making, with an emphasis on building intelligent systems that can perceive, reason, and act reliably in real-world environments under uncertainty. I am particularly interested in the integration of learning, perception, and control for robust deployment in dynamic and physically grounded settings.</p>
-    <p class="scholar-profile__links"><a href="mailto:ksambouphd726@stu.alliance.edu.in">Email</a><a href="{{ '/phd/' | relative_url }}">Research profile</a><a href="{{ '/cv/' | relative_url }}">CV</a><a href="{{ '/publications/' | relative_url }}">Publications</a></p>
+    <p class="scholar-profile__links"><a href="mailto:ksambouphd726@stu.alliance.edu.in">Email</a><a href="{{ '/docs/' | relative_url }}">Research</a><a href="{{ '/cv/' | relative_url }}">CV</a><a href="{{ '/publications/' | relative_url }}">Publications</a><a href="{{ '/projects/' | relative_url }}">Projects</a></p>
   </div>
 </div>
 
 ## Research focus
 
-<style>
-  #research-focus + style + ul strong {
-    color: var(--global-theme-color);
-    background-color: rgba(31, 58, 95, 0.08);
-    background-color: color-mix(in srgb, var(--global-theme-color) 10%, transparent);
-    border-radius: 3px;
-    padding: 0.08em 0.28em;
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
-  }
-</style>
-
-- **Cyber-physical systems** — sensing, computation, and control for robust operation in physical environments.
-- **Embodied AI** — policies for agents that act through interaction with the world, not static inference alone.
-- **LLMs / VLA** — language-guided perception and action for embodied agents.
-- **Multimodal intelligence** — vision, signals, and context for robust perception and reasoning.
-- **Autonomous systems** — adaptive planning and execution under uncertainty and dynamic constraints.
-- **Artificial Intelligence of Things (AIoT)** — connecting devices, sensing, and adaptive intelligence.
-- **Edge AI and TinyML** — efficient on-device inference under compute and power constraints.
-- **Federated and Distributed Learning** — collaborative training across decentralized data and devices.
-- **Edge–Fog–Cloud computing** — distributing computation from endpoints through gateways to cloud.
-- **IoT and intelligent sensor networks** — connected sensing for real-time monitoring and response.
-- **Digital Twins and intelligent systems** — data-linked models for simulation, prediction, and control.
-- **AI/IoT applications for environmental monitoring, energy, smart cities and industry** — connected intelligence for real-world challenges.
+Themes include cyber-physical systems, embodied AI, multimodal intelligence, edge and IoT, and autonomous systems in real-world settings. The full profile — organized by area, with links to publications and code — is on the <a href="{{ '/docs/' | relative_url }}">docs</a> page.
 
 ## Education
 
