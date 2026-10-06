@@ -2,12 +2,11 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research projects and technical implementations spanning Machine Learning, Computer Vision, Embedded Systems, and Software Development.
-# Projects are defined in the _projects/ directory
+description: A growing collection of your cool projects.
 nav: true
-nav_order: 3 # Navigation order in menu
-display_categories: [research, ongoing, development, hardware, work, presentation]
-horizontal: false # set to true for horizontal layout
+nav_order: 3
+display_categories: [work, fun]
+horizontal: false
 ---
 
 <!-- pages/projects.md -->

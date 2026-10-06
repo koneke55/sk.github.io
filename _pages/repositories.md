@@ -1,11 +1,9 @@
 ---
 layout: page
-permalink: /repositories/ # Repositories page URL
+permalink: /repositories/
 title: repositories
-description: Explore my GitHub repositories featuring research projects, code implementations, and open-source contributions in Machine Learning, Computer Vision, and Software Development. Includes vision-language models, deep learning implementations, and AI research projects.
-# Repository data is configured in _data/repositories.yml
 nav: true
-nav_order: 5
+nav_order: 4
 ---
 
 {% if site.data.repositories.github_users %}
@@ -45,12 +43,4 @@ nav_order: 5
     {% include repository/repo.liquid repository=repo %}
   {% endfor %}
 </div>
-{% endif %}
-
----
-
-## GitHub Contributions
-
-{% if site.data.socials.github_username %}
-  {% include github_stats.liquid %}
 {% endif %}

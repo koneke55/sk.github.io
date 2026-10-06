@@ -1,5 +1,4 @@
 ---
-# Template example post for Jupyter notebooks
 layout: post
 title: a post with jupyter notebook
 date: 2023-07-04 08:57:00-0400

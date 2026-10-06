@@ -88,7 +88,7 @@ latest_posts:
 
 ## Research focus
 
-Themes include cyber-physical systems, embodied AI, multimodal intelligence, edge and IoT, and autonomous systems in real-world settings. The full profile — organized by area, with links to publications and code — is on the <a href="{{ '/docs/' | relative_url }}">docs</a> page.
+Themes include cyber-physical systems, embodied AI, multimodal intelligence, edge and IoT, and autonomous systems in real-world settings. The full details — is on the <a href="{{ '/docs/' | relative_url }}">docs</a> page.
 
 ## Education
 

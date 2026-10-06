@@ -1,0 +1,19 @@
+github_users:
+  - koneke55
+
+repo_description_lines_max: 2
+
+github_repos:
+  - koneke55/cuda-parallel-patterns
+  - koneke55/Mmvlm4SCD
+  - koneke55/gpu-image-pipeline
+  - koneke55/kernel-gpt-v01
+  - koneke55/cnn-sbms-ml
+  - koneke55/PINNsmbs
+  - koneke55/MEsohEstimator
+  - koneke55/TCNestimator
+  - koneke55/Coca-Fall-Detection-
+  - koneke55/nanoVLM
+  - koneke55/activation-functions-dl
+  - koneke55/FileOrganizer.Rust
+  - koneke55/AI-Derma-Doctor-Gemini

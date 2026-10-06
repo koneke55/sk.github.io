@@ -1,0 +1,120 @@
+cv:
+  name: Sambou KONE
+  label: PhD Research Scholar | Computer Engineering
+  email: ksambouphd726@stu.alliance.edu.in
+  phone: +223 77 81 87 01
+  location: Bangalore, India
+  url: https://koneke55.github.io/sk.github.io/
+  image: ""
+  summary: PhD Research Scholar in Computer Engineering at Alliance University, Bangalore. Background in electronics, telecommunications, embedded systems, and machine learning, with research interests in cyber-physical systems, embodied AI, multimodal intelligence, and edge AI.
+
+  social_networks:
+    - network: GitHub
+      username: koneke55
+    - network: LinkedIn
+      username: sambou-kone-843bb6218
+    - network: Google Scholar
+      username: DRjeWTkAAAAJ
+
+  sections:
+    Education:
+      - institution: Alliance University, School of Advanced Computing (ASAC)
+        location: Bangalore, India
+        area: Computer Engineering
+        studyType: PhD
+        start_date: 2026
+        end_date: Present
+        highlights:
+          - Research in intelligent systems and real-world AI applications.
+
+      - institution: Jain University
+        location: Bangalore, India
+        area: Electronics and Communication Engineering
+        studyType: B.Tech
+        start_date: 2020
+        end_date: 2024
+        score: 4.56/5.0
+        highlights:
+          - Department topper; thesis on deep learning for battery management systems.
+
+      - institution: National School of Engineering (ENI-ABT)
+        location: Bamako, Mali
+        area: Computer Engineering and Telecommunications
+        studyType: B.Eng.
+        start_date: 2016
+        end_date: 2019
+        highlights:
+          - Capstone: student management system using PHP, JavaScript, and MySQL.
+
+    Experience:
+      - company: ObjectWays Technologies
+        position: Data Analyst, Machine Learning Data Operations
+        location: Remote, Chennai, India
+        start_date: 2024-11
+        end_date: Present
+        highlights:
+          - Prepared LiDAR object-detection and French speech-to-text datasets for machine-learning systems.
+          - Built data-quality and ETL pipelines with BigQuery, Dataform, Cloud Data Fusion, and Apache Beam.
+
+      - company: Jain University
+        position: Student Researcher
+        location: Bangalore, India
+        start_date: 2023-04
+        end_date: 2024-10
+        highlights:
+          - Researched deep-learning battery management and embedded systems for real-time applications.
+          - Implemented DSP algorithms including convolution, DFT, and FFT.
+
+      - company: Celeste Telecom Mali Sarl
+        position: Network Systems Engineer Intern
+        location: Bamako, Mali
+        start_date: 2020-10
+        end_date: 2022-02
+        highlights:
+          - Configured enterprise VoIP and multi-vendor network infrastructure.
+          - Worked with BGP, OSPF, EIGRP, VLAN, SD-WAN, and SONiC.
+
+    Publications:
+      - title: Smart Battery Management System for Portable Devices to Enhance Battery Life Based on Machine Learning
+        authors:
+          - Sambou Kone
+        publisher: International Journal of Innovative Research in Technology
+        releaseDate: 2024-04
+        url: https://doi.org/10.64643/IJIRTV10I11-163173-459
+
+    Projects:
+      - name: Deep Learning for Battery Management Systems
+        summary: Estimated battery state of charge, state of health, and remaining useful life using machine-learning models.
+        start_date: 2023
+        end_date: 2024
+
+      - name: Digital Signal Processing Algorithms
+        summary: Implemented signal generation, convolution, DFT, and FFT algorithms with Python.
+        start_date: 2023
+        end_date: 2023
+
+    Skills:
+      - name: Programming
+        keywords: Python, C/C++, MATLAB, SQL, Java
+      - name: Machine Learning and AI
+        keywords: TensorFlow, Scikit-learn, deep learning, NLP, LLMs, generative AI
+      - name: Embedded and Hardware
+        keywords: VLSI, System-on-Chip, microcontrollers, FPGAs, embedded systems
+      - name: Signal Processing
+        keywords: DSP, image processing, machine vision, DFT, FFT, filter design
+      - name: Data Engineering
+        keywords: BigQuery, Apache Beam, Dataform, Cloud Data Fusion, ETL, Encord, SageMaker
+      - name: Networking
+        keywords: BGP, OSPF, EIGRP, VLAN, SD-WAN, SONiC, VoIP, 3G/4G
+
+    Languages:
+      - name: French
+        summary: Native
+      - name: English
+        summary: Fluent
+      - name: Arabic
+        summary: Fluent
+      - name: Hindi
+        summary: Fluent
+      - name: Spanish
+        summary: Conversational

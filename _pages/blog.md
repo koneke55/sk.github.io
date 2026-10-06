@@ -1,11 +1,9 @@
 ---
 layout: default
-permalink: /blog/ # Blog page URL
+permalink: /blog/
 title: blog
-nav: true
-nav_order: 1 # Navigation order in menu
-disabled: true # Blog page currently disabled
-# Blog posts are stored in _posts/ directory
+nav: false
+nav_order: 1
 pagination:
   enabled: true
   collection: posts

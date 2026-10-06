@@ -1,10 +1,7 @@
 ---
-# News page configuration
-layout: page # Page layout template
+layout: page
 title: news
-permalink: /news/ # News page URL
-description: Latest news and announcements
-# News items are stored in _news/ directory
+permalink: /news/
 ---
 
 {% include news.liquid %}

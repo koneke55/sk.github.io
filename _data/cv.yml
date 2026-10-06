@@ -1,275 +1,120 @@
-# CV data configuration file
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Sambou KONE
-    - name: Date of Birth
-      value: Available upon request
-    - name: Nationality
-      value: Malian
-    - name: Email
-      value: ksambouphd726@stu.alliance.edu.in
-    - name: Phone
-      value: +223 77 81 87 01
-    - name: Address
-      value: Sector 5, Mamaribougou, Bamako, Mali, West Africa
-    - name: LinkedIn
-      value: linkedin.com/in/sambou-kone-843bb6218
-    - name: GitHub
-      value: github.com/koneke55
-    - name: Google Scholar
-      value: DRjeWTkAAAAJ
-    - name: Research Gate
-      value: Sambou-Kone
-    - name: Career Objective
-      value: PhD Research Scholar at Alliance School of Computing, Bangalore (2026 to present), focused on Cyber-Physical Systems, Embodied AI, Multimodal Intelligence, and Autonomous Systems
-    - name: Research Interests
-      value: Machine Learning, Computer Vision, Embedded AI Systems, Signal Processing, Applied Intelligent Systems, Deep Learning for Real-World Deployment
-    - name: Languages
-      value: French (Native), English (Fluent), Arabic (Fluent), Hindi (Fluent), Spanish (Conversational)
+cv:
+  name: Sambou KONE
+  label: PhD Research Scholar | Computer Engineering
+  email: ksambouphd726@stu.alliance.edu.in
+  phone: +223 77 81 87 01
+  location: Bangalore, India
+  url: https://koneke55.github.io/sk.github.io/
+  image: ""
+  summary: PhD Research Scholar in Computer Engineering at Alliance University, Bangalore. Background in electronics, telecommunications, embedded systems, and machine learning, with research interests in cyber-physical systems, embodied AI, multimodal intelligence, and edge AI.
 
-- title: Education
-  type: time_table
-  contents:
-    - title: Bachelor of Technology in Electronics & Communication Engineering
-      institution: Jain University (in collaboration with Texas Instruments), Bangalore, Karnataka, India
-      year: 2020 - 2024
-      description:
-        - "GPA: 3.64/4.00 (9.106/10) - Department Topper & Gold Medalist"
-        - "Ranking: 1st out of entire ECE department"
-        - "Program: Industry-driven curriculum in collaboration with Texas Instruments and Intel"
-        - "Thesis: Smart Battery Management Systems to Enhance Battery Life Based on Deep Learning"
-        - "Supervisor: Prof. Sunil MP (https://scholar.google.com/citations?user=_Ryz6bQAAAAJ)"
-        - "Core Coursework: Digital Signal Processing, Analog & Digital Communication Systems, Wireless Communication, Control Systems, Electromagnetic Theory, Electronic Devices & Circuits, Network Theory, Signal & Systems, Power Electronics"
-        - "Specialized Coursework: VLSI Design & Technology (Texas Instruments collaboration), Embedded Systems, Microprocessors & Microcontrollers, FPGAs & Digital Design, Image Processing, Machine Learning, Deep Learning, Computer Vision"
-        - "Laboratory Work: Electronics Circuits Lab, Communication Systems Lab, Microprocessor & Microcontroller Lab, VLSI Lab"
-        - Developed ML models using Scikit-learn and TensorFlow for State-of-Charge (SoC), State-of-Health (SoH), and Remaining Useful Life (RUL) estimation
-        - Achieved significant improvements in battery life prediction using MAE, RMSE, and R² metrics
-        - Published research in International Journal of Innovative Research in Technology (IJIRT), Vol. 10, Issue 11, April 2024
-        - Minor Project - Cotton Wool Detection for Diabetic Retinopathy using Computer Vision and Image Processing (Supervisor - Prof. Chethan GS)
-        - Access to ISRO-supported NavIC Lab for advanced research
-    - title: Master 1 Studies (Non-Degree)
-      institution: National School of Engineering (ENI-ABT), Bamako, Mali
-      year: 2019 - 2020
-      description:
-        - "Focus: Artificial Intelligence, Machine Learning, Signal Processing"
-        - "Thesis: Human Voice Recognition System Based on Feed Forward Neural Networks for Platforms"
-        - "Supervisor: Dr. Abdoulaye Sidibe"
-        - Implemented speaker recognition system using Python 3, PyTorch, and TensorFlow
-        - Utilized NumPy/Librosa for Digital Signal Processing
-        - Extracted MFCC (Mel-Frequency Cepstral Coefficients) and FBANK features for voice analysis
-        - Achieved high accuracy, F1-score, and low Equal Error Rate (EER) compared to traditional methods
-    - title: Bachelor of Computer & Telecom Engineering
-      institution: National School of Engineering (ENI-ABT), Bamako, Mali
-      year: 2016 - 2019
-      description:
-        - "Ranking: 2nd out of 16 students"
-        - "Program: Licence in Génie Informatique et Télécommunications (Computer Engineering & Telecommunications)"
-        - "Focus: Software Development, Database Systems, Telecommunications & Networks, Web Technologies"
-        - "Core Coursework: Computer Systems & Software, Telecommunications & Networks Engineering, Mobile Technology Applications, Network Protocols & Infrastructure"
-        - "Programming & Development: SQL & Database Design (Merise), Web Development (PHP, JavaScript, HTML/CSS), Object-Oriented Programming, Data Structures & Algorithms, Software Engineering, UML & System Design"
-        - "Final Project: Student Management System using PHP, JavaScript, HTML/CSS, Bootstrap"
-        - Developed full-stack web application with MySQL database integration and responsive UI
-        - Strong foundation in telecommunications systems and network infrastructure
+  social_networks:
+    - network: GitHub
+      username: koneke55
+    - network: LinkedIn
+      username: sambou-kone-843bb6218
+    - network: Google Scholar
+      username: DRjeWTkAAAAJ
 
-- title: Research & Professional Experience
-  type: time_table
-  contents:
-    - title: Co-Founder & Chief Technology Officer
-      institution: Super DataInsights & AI Scientists Innovations, Bamako, Mali
-      year: November 2024 - Present
-      description:
-        - Lead research initiatives in vision-language models and multimodal AI systems
-        - Develop advanced computer vision algorithms including Vision Transformers (ViT) and DTFR
-        - Design and implement AI solutions for IoT applications
-        - Manage research team and establish partnerships with academic institutions
-        - Target publication in top-tier ML/CV conferences (CVPR, ICCV, NeurIPS, ICML)
-        - Drive innovation in AI-driven data analytics and insights
-    - title: Data Analyst (Remote - Full Time)
-      institution: ObjectWays Technologies, Chennai, Tamil Nadu, India
-      year: November 2024 - Present
-      description:
-        - Contribute to Amex Speech-to-Text (SST) annotation project for French CCP and CM interactions
-        - Process and clean French customer service transcripts for Machine Learning accuracy testing
-        - Perform large-scale data analytics and ETL processing using BigQuery SQL, Apache Beam, Dataform, and Cloud Data Fusion
-        - Achieve 90% accuracy in NLP-based quality monitoring for banking service interactions
-        - Utilize advanced NLP tools - vTensorAct Studio, Amazon SageMaker, and Encord
-        - Conduct LiDAR object detection data annotation for autonomous vehicle applications
-        - Provide insights for ML model improvement and customer service quality enhancement
-    - title: Student Researcher
-      institution: Jain University, Bangalore, Karnataka, India
-      year: April 2023 - October 2024
-      description:
-        - Conducted research on Smart Battery Management Systems for Autonomous Vehicles using deep learning
-        - Developed predictive models for battery health monitoring and lifecycle optimization
-        - Worked extensively on embedded systems (microcontrollers and FPGAs)
-        - Performed digital signal processing and image processing research
-        - Designed and implemented real-time intelligent systems
-        - Published findings in International Journal of Innovative Research in Technology (Vol. 10, Issue 11, 2024)
-        - Collaborated with Prof. Sunil MP (https://scholar.google.com/citations?user=_Ryz6bQAAAAJ) on battery management research
-    - title: Network Systems Engineer (Intern)
-      institution: Celeste Telecom Mali Sarl, Bamako, Mali
-      year: October 2020 - February 2022
-      description:
-        - Assessed business communication needs and recommended PABX/VoIP solutions
-        - Configured and managed enterprise-level network infrastructure
-        - Worked with multiple vendor platforms - Cisco, Huawei, Fortinet, and Netgate systems
-        - Implemented and maintained L2/L3 routing protocols (BGP, OSPF, EIGRP, RIP)
-        - Configured VLANs, STP (Spanning Tree Protocol), and VTP (VLAN Trunking Protocol)
-        - Deployed SD-WAN and SONiC (Software for Open Networking in the Cloud) solutions
-        - Performed network troubleshooting, optimization, and security configuration
-        - Installed and upgraded network hardware and software systems
+  sections:
+    Education:
+      - institution: Alliance University, School of Advanced Computing (ASAC)
+        location: Bangalore, India
+        area: Computer Engineering
+        studyType: PhD
+        start_date: 2026
+        end_date: Present
+        highlights:
+          - Research in intelligent systems and real-world AI applications.
 
-- title: Teaching & Service
-  type: time_table
-  contents:
-    - title: Generative AI Tools Instructor
-      year: 2022 - Present
-      description:
-        - Provide tutoring on large language models (ChatGPT, Perplexity, DeepSeek)
-        - Teach generative AI automation and AI agent development using n8n and TensorAct
-        - Offer AI-assisted coding and revision support
-    - title: French Language Instructor
-      year: 2020 - Present
-      description:
-        - Offer online French tutoring for levels A1–C2 as a native speaker
-    - title: Volunteer
-      institution: Social Charity Youth of Mamaribougou, Mali
-      year: 2019 - Present
-      description:
-        - Support widows and orphans through welfare initiatives and resource distribution
+      - institution: Jain University
+        location: Bangalore, India
+        area: Electronics and Communication Engineering
+        studyType: B.Tech
+        start_date: 2020
+        end_date: 2024
+        score: 4.56/5.0
+        highlights:
+          - Department topper; thesis on deep learning for battery management systems.
 
-- title: Publications & Research Projects
-  type: time_table
-  contents:
-    - year: 2024
-      items:
-        - "Kone, S., & Sunil, M.P. (2024). Smart Battery Management System for Portable Devices to Enhance Battery Life Based on Machine Learning. International Journal of Innovative Research in Technology (IJIRT), Vol. 10, Issue 11, April 2024. ISSN 2349-6002. DOI 10.64643/IJIRTV10I11-163173-459."
-        - "Cotton Wool Detection for Diabetic Retinopathy. Minor Project Research, ECE Department, Jain University, Bangalore. Supervisor - Prof. Chethan GS. April 2024."
-    - year: 2019-2020
-      items:
-        - "Human Voice Recognition System Based on Feed Forward Neural Networks for Platforms. Master's Thesis, National School of Engineering ENI ABT, Bamako, Mali. Supervisor - Dr. Abdoulaye Sidibe."
+      - institution: National School of Engineering (ENI-ABT)
+        location: Bamako, Mali
+        area: Computer Engineering and Telecommunications
+        studyType: B.Eng.
+        start_date: 2016
+        end_date: 2019
+        highlights:
+          - Capstone: student management system using PHP, JavaScript, and MySQL.
 
-- title: Conference Presentations, Technical Papers & Awards
-  type: time_table
-  contents:
-    - year: 2023
-      items:
-        - "Electronics and Communication Engineering – 2030. Best Presentation Award, Avalanche Club, ECE Department, Jain University, Bangalore, March 2023."
-        - "CMOS Power Minimization Techniques for Portable Devices. Paper submitted to Jain FET Best Paper Competition, February 2023 (Unpublished)."
-    - year: 2022
-      items:
-        - "Tactical Advanced Computer (TAC). Technical presentation in Embedded Systems Course, Jain University, May 2022."
+    Experience:
+      - company: ObjectWays Technologies
+        position: Data Analyst, Machine Learning Data Operations
+        location: Remote, Chennai, India
+        start_date: 2024-11
+        end_date: Present
+        highlights:
+          - Prepared LiDAR object-detection and French speech-to-text datasets for machine-learning systems.
+          - Built data-quality and ETL pipelines with BigQuery, Dataform, Cloud Data Fusion, and Apache Beam.
 
-- title: Technical Skills
-  type: nested_list
-  contents:
-    - title: Programming Languages
-      items:
-        - "Python (Advanced - Primary language for ML/AI)"
-        - "C/C++ (Proficient - Embedded systems, system programming)"
-        - "MATLAB (Proficient - Signal processing, simulations)"
-        - "Java (Intermediate - Object-oriented programming)"
-        - "PHP, JavaScript, HTML/CSS (Web development)"
-        - "SQL (Advanced - Database management and queries)"
-    - title: Machine Learning & Deep Learning
-      items:
-        - "Frameworks: PyTorch, TensorFlow, Keras, Scikit-learn"
-        - "Libraries: NumPy, Pandas, Matplotlib, Seaborn, SciPy"
-        - "Computer Vision: OpenCV, Vision Transformers (ViT), Image Processing"
-        - "Vision-Language Models: Multimodal AI, CLIP-based architectures"
-        - "NLP: Natural Language Processing, Speech Recognition, Text Analysis"
-        - "Model Development: Training, Fine-tuning, Hyperparameter Optimization"
-        - "Evaluation Metrics: MAE, RMSE, R², Accuracy, F1-Score, EER"
-    - title: Data Engineering & Analytics
-      items:
-        - "BigQuery SQL (Advanced - Large-scale data analytics)"
-        - "ETL Processing: Apache Beam, Dataform, Cloud Data Fusion"
-        - "Data Preprocessing & Cleaning"
-        - "Speech-to-Text Systems (French, English)"
-        - "Data Annotation Tools: vTensorAct Studio, Amazon SageMaker, Encord"
-        - "LiDAR Data Processing for Autonomous Vehicles"
-    - title: Embedded Systems & Hardware
-      items:
-        - "Microcontrollers: Arduino, STM32, ARM Cortex"
-        - "FPGAs: FPGA design and programming"
-        - "VLSI Design and RTL (Register Transfer Level)"
-        - "Digital Signal Processing (DSP)"
-        - "Digital Image Processing"
-        - "Real-time Intelligent Systems"
-        - "IoT Systems Design and Implementation"
-    - title: Networking & Communications
-      items:
-        - "Routing Protocols: BGP, OSPF, EIGRP, RIP"
-        - "Switching Technologies: VLANs, STP, VTP"
-        - "Network Infrastructure: Cisco, Huawei, Fortinet, Netgate"
-        - "VoIP & PABX Solutions"
-        - "SD-WAN (Software-Defined Wide Area Network)"
-        - "SONiC (Software for Open Networking in the Cloud)"
-    - title: Development Tools & Platforms
-      items:
-        - "Version Control: Git, GitHub"
-        - "Cloud Platforms: Google Cloud Platform (GCP), AWS"
-        - "Development Environments: Jupyter, VS Code, PyCharm"
-        - "Containerization: Docker (Familiar)"
-        - "CI/CD: GitHub Actions (Familiar)"
-    - title: Soft Skills
-      items:
-        - "Research & Technical Writing"
-        - "Project Management"
-        - "Team Leadership & Collaboration"
-        - "Problem Solving & Critical Thinking"
-        - "Teaching & Mentoring"
-        - "Cross-cultural Communication (Multilingual)"
+      - company: Jain University
+        position: Student Researcher
+        location: Bangalore, India
+        start_date: 2023-04
+        end_date: 2024-10
+        highlights:
+          - Researched deep-learning battery management and embedded systems for real-time applications.
+          - Implemented DSP algorithms including convolution, DFT, and FFT.
 
-- title: Academic Achievements & Honors
-  type: time_table
-  contents:
-    - year: 2024
-      items:
-        - "Department Topper & Gold Medalist - BTech Electronics & Communication Engineering, Jain University (GPA 3.64/4.00)"
-        - "Ranked 1st out of entire ECE department at Jain University"
-        - "Published research paper in International Journal (IJIRT)"
-    - year: 2023
-      items:
-        - "Best Presentation Award - ECE Department Avalanche Club, Jain University"
-    - year: 2019
-      items:
-        - "Ranked 2nd out of 16 students - Bachelor of Computer & Telecom Engineering, National School of Engineering, Mali"
+      - company: Celeste Telecom Mali Sarl
+        position: Network Systems Engineer Intern
+        location: Bamako, Mali
+        start_date: 2020-10
+        end_date: 2022-02
+        highlights:
+          - Configured enterprise VoIP and multi-vendor network infrastructure.
+          - Worked with BGP, OSPF, EIGRP, VLAN, SD-WAN, and SONiC.
 
-- title: Professional Memberships & Certifications
-  type: list
-  contents:
-    - "Google Scholar Profile - Active researcher with published work"
-    - "ResearchGate Member - Academic networking and collaboration"
-    - "GitHub Contributor - Open source and project repositories"
+    Publications:
+      - title: Smart Battery Management System for Portable Devices to Enhance Battery Life Based on Machine Learning
+        authors:
+          - Sambou Kone
+        publisher: International Journal of Innovative Research in Technology
+        releaseDate: 2024-04
+        url: https://doi.org/10.64643/IJIRTV10I11-163173-459
 
-- title: Interests & Extracurricular Activities
-  type: nested_list
-  contents:
-    - title: Research Interests
-      items:
-        - Quantum Machine Learning and quantum computing applications
-        - Computer Vision and multimodal AI systems
-        - Embedded AI and edge computing
-        - Vision-Language Models (VLMs)
-        - Deep Learning for signal and image processing
-    - title: Professional Development
-      items:
-        - Reading current ML/AI research papers and attending virtual conferences
-        - Finished reading "Probabilistic Machine Learning" by Kevin P. Murphy
-        - Following latest developments in Vision Transformers and Large Language Models
-    - title: Community Service
-      items:
-        - Active volunteer with Social Charity Youth of Mamaribougou (2019-Present)
-        - Supporting education initiatives for underprivileged children
-        - Contributing to community welfare programs in Mali
+    Projects:
+      - name: Deep Learning for Battery Management Systems
+        summary: Estimated battery state of charge, state of health, and remaining useful life using machine-learning models.
+        start_date: 2023
+        end_date: 2024
 
-- title: References
-  type: list
-  contents:
-    - "Prof. Sunil MP - Thesis Supervisor, Jain University, Bangalore, India (https://scholar.google.com/citations?user=_Ryz6bQAAAAJ)"
-    - "Dr. Abdoulaye Sidibe - Thesis Supervisor, National School of Engineering ENI ABT, Mali"
-    - "Prof. Chethan GS - Project Supervisor, Jain University, Bangalore, India"
-    - "Additional references available upon request"
+      - name: Digital Signal Processing Algorithms
+        summary: Implemented signal generation, convolution, DFT, and FFT algorithms with Python.
+        start_date: 2023
+        end_date: 2023
+
+    Skills:
+      - name: Programming
+        keywords: Python, C/C++, MATLAB, SQL, Java
+      - name: Machine Learning and AI
+        keywords: TensorFlow, Scikit-learn, deep learning, NLP, LLMs, generative AI
+      - name: Embedded and Hardware
+        keywords: VLSI, System-on-Chip, microcontrollers, FPGAs, embedded systems
+      - name: Signal Processing
+        keywords: DSP, image processing, machine vision, DFT, FFT, filter design
+      - name: Data Engineering
+        keywords: BigQuery, Apache Beam, Dataform, Cloud Data Fusion, ETL, Encord, SageMaker
+      - name: Networking
+        keywords: BGP, OSPF, EIGRP, VLAN, SD-WAN, SONiC, VoIP, 3G/4G
+
+    Languages:
+      - name: French
+        summary: Native
+      - name: English
+        summary: Fluent
+      - name: Arabic
+        summary: Fluent
+      - name: Hindi
+        summary: Fluent
+      - name: Spanish
+        summary: Conversational

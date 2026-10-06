@@ -34,23 +34,114 @@ body.sticky-bottom-footer {
 }
 
 .container {
-  max-width: $max-content-width;
+  max-width: 100%;
 }
 
 // Profile
 .profile {
+  float: left;
+  max-width: 280px;
+  margin: 0 1.5rem 0.75rem 0;
+
   img {
     width: 100%;
     background: transparent;
     object-fit: cover;
+    display: block;
   }
-  
+
   figure {
     background: transparent;
     display: inline-block;
-    
+
     img {
       background: transparent;
+    }
+  }
+}
+
+// Minimal academic landing page
+.about-home {
+  max-width: 760px;
+  margin: 0 auto;
+
+  .post-header {
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .post-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.35rem, 6vw, 3.2rem);
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.05;
+  }
+
+  .desc {
+    max-width: 640px;
+    margin-top: 0.85rem;
+    color: var(--global-text-color-light);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  article {
+    padding-top: 0.5rem;
+
+    > p:first-child {
+      margin-top: 0;
+      font-size: 1.05rem;
+      line-height: 1.75;
+    }
+
+    > h2 {
+      margin-top: 2.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--global-divider-color);
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-transform: none;
+    }
+
+    > ul {
+      padding-left: 0;
+      list-style: none;
+
+      > li {
+        padding: 0.75rem 0;
+        border-top: 1px solid var(--global-divider-color);
+      }
+    }
+
+    .publications {
+      .col-sm-2 {
+        display: none;
+      }
+
+      .col-sm-8 {
+        flex: 0 0 100%;
+        max-width: 100%;
+      }
+
+      .row {
+        padding: 1rem 0;
+        border-bottom: 1px solid var(--global-divider-color);
+      }
+
+      .preview {
+        width: 120px;
+        max-width: 120px;
+        height: auto;
+        border-radius: 0.5rem;
+        object-fit: cover;
+        margin-right: 1rem;
+        display: block;
+      }
+
+      .title {
+        font-weight: 600;
+      }
     }
   }
 }
