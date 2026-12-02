@@ -17,6 +17,11 @@ latest_posts:
 ---
 
 <style>
+  .post {
+    max-width: 1040px;
+    margin-inline: auto;
+  }
+
   .scholar-profile {
     display: grid;
     grid-template-columns: 172px minmax(0, 1fr);
