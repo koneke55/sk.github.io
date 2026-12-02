@@ -103,3 +103,11 @@ See <a href="{{ '/cv/' | relative_url }}">CV</a> for the full academic and profe
 ---
 
 I am interested in collaborations on embodied perception, multimodal learning, and the real-world deployment of autonomous intelligent systems.
+
+<section aria-labelledby="visitor-map-title" style="margin: 3rem 0 2rem; padding: 2rem 0; border-top: 1px solid var(--global-divider-color); text-align: center;">
+  <h2 id="visitor-map-title">Visitor map</h2>
+  <p>See where visitors are coming from around the world.</p>
+  <a href="https://clustrmaps.com/site/NqjxYks6RI5qJhOsgpnQUPEoBVgCdfRwf7qq2Hzk1MY" title="Visitor map" target="_blank" rel="noopener noreferrer">
+    <img src="https://www.clustrmaps.com/map_v2.png?d=NqjxYks6RI5qJhOsgpnQUPEoBVgCdfRwf7qq2Hzk1MY&amp;cl=ffffff" alt="Visitor map showing website visits around the world" loading="lazy" decoding="async" style="max-width: 100%; height: auto; border-radius: 8px;">
+  </a>
+</section>
