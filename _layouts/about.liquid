@@ -72,9 +72,5 @@ layout: default
       {% include newsletter.liquid center=true %}
     {% endif %}
 
-    <!-- ClustrMaps Visitor Map - Only on landing page -->
-    {% if page.permalink == '/' or page.url == '/' or page.url == '/index.html' %}
-      {% include clustrmaps.liquid %}
-    {% endif %}
   </article>
 </div>
