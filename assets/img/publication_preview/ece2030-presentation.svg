@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title description">
+  <title id="title">ECE 2030 Conference Presentation</title>
+  <desc id="description">An original abstract circuit-board illustration for an Electronics and Communication Engineering presentation.</desc>
+  <rect width="960" height="600" rx="24" fill="#f3f6fa"/>
+  <path d="M0 430h230l72-72h130l58-58h170l66-66h234" fill="none" stroke="#1b365d" stroke-width="12" opacity=".14"/>
+  <path d="M0 492h160l85-85h152l58-58h174l76-76h255" fill="none" stroke="#087e8b" stroke-width="8" opacity=".2"/>
+  <g fill="#087e8b" opacity=".72">
+    <circle cx="230" cy="430" r="13"/>
+    <circle cx="432" cy="358" r="13"/>
+    <circle cx="660" cy="300" r="13"/>
+    <circle cx="820" cy="234" r="13"/>
+  </g>
+  <rect x="76" y="92" width="12" height="290" rx="6" fill="#087e8b"/>
+  <text x="124" y="230" fill="#1b365d" font-family="Arial, Helvetica, sans-serif" font-size="110" font-weight="700">ECE 2030</text>
+  <text x="128" y="292" fill="#45556c" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="3">CONFERENCE PRESENTATION</text>
+  <text x="128" y="350" fill="#087e8b" font-family="Arial, Helvetica, sans-serif" font-size="26">Jain University - 2023</text>
+</svg>
