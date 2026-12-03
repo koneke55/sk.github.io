@@ -4,6 +4,8 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
+cv_format: rendercv
+cv_pdf: /assets/pdf/Sambou_Kone_CV_General.pdf
 ---
 
 <p><a href="{{ '/assets/pdf/Sambou_Kone_CV_General.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Download CV (PDF)</a></p>
@@ -38,7 +40,7 @@ PhD Research Scholar in Computer Engineering at Alliance University, School of A
 
 ## Publication
 
-Kone, S. “Smart Battery Management System for Portable Devices to Enhance Battery Life Based on Machine Learning.” *International Journal of Innovative Research in Technology*, Vol. 10, Issue 11, 2024. [DOI](https://doi.org/10.64643/IJIRTV10I11-163173-459)
+Kone, S. “Smart Battery Management System for Portable Devices to Enhance Battery Life Based on Machine Learning.” _International Journal of Innovative Research in Technology_, Vol. 10, Issue 11, 2024. [DOI](https://doi.org/10.64643/IJIRTV10I11-163173-459)
 
 ## Technical Skills
 

@@ -9,7 +9,7 @@ toc:
   sidebar: left
 ---
 
-I am **Sambou KONE**, a **PhD Research Scholar** at Alliance School of Computing, Bangalore (2026 to present). My work focuses on intelligent systems that **perceive, reason, and act** reliably in physical environments under uncertainty, integrating learning, perception, and control for real-world deployment.
+I am **Sambou KONE**, a **PhD Research Scholar** in Computer Engineering at Alliance University, School of Advanced Computing (ASAC), Bangalore (2026 to present). My work focuses on intelligent systems that **perceive, reason, and act** reliably in physical environments under uncertainty, integrating learning, perception, and control for real-world deployment.
 
 ## Research focus
 
@@ -67,21 +67,21 @@ My research addresses how learning-based systems can operate under **real-world 
 
 ## Academic background
 
-- **PhD, Computer Engineering** — Alliance School of Computing, Bangalore (2026 to present)
+- **PhD, Computer Engineering** — Alliance University, School of Advanced Computing (ASAC), Bangalore (2026 to present)
 - **B.Tech, Electronics & Communication Engineering** — Jain University × Texas Instruments, Bangalore (2020–2024)
 - **B.Eng., Computer & Telecom Engineering** — ENI-ABT, Bamako (2016–2019)
 
 ## Materials on this site
 
-| Resource | Link |
-| -------- | ---- |
-| About | <a href="{{ '/' | relative_url }}">home</a> |
-| CV (web) | <a href="{{ '/cv/' | relative_url }}">cv</a> |
-| CV (PDF) | <a href="{{ '/assets/pdf/Sambou_Kone_CV_General.pdf' | relative_url }}">Sambou_Kone_CV_General.pdf</a> |
-| Publications | <a href="{{ '/publications/' | relative_url }}">publications</a> |
-| Projects | <a href="{{ '/projects/' | relative_url }}">projects</a> |
-| Code | <a href="{{ '/repositories/' | relative_url }}">repositories</a> · <a href="https://github.com/koneke55">GitHub</a> |
-| Scholar | <a href="https://scholar.google.com/citations?user=DRjeWTkAAAAJ">Google Scholar</a> |
+| Resource     | Link                                                                                |
+| ------------ | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| About        | <a href="{{ '/'                                                                     | relative_url }}">home</a>                                                            |
+| CV (web)     | <a href="{{ '/cv/'                                                                  | relative_url }}">cv</a>                                                              |
+| CV (PDF)     | <a href="{{ '/assets/pdf/Sambou_Kone_CV_General.pdf'                                | relative_url }}">Sambou_Kone_CV_General.pdf</a>                                      |
+| Publications | <a href="{{ '/publications/'                                                        | relative_url }}">publications</a>                                                    |
+| Projects     | <a href="{{ '/projects/'                                                            | relative_url }}">projects</a>                                                        |
+| Code         | <a href="{{ '/repositories/'                                                        | relative_url }}">repositories</a> · <a href="https://github.com/koneke55">GitHub</a> |
+| Scholar      | <a href="https://scholar.google.com/citations?user=DRjeWTkAAAAJ">Google Scholar</a> |
 
 ## Contact
 

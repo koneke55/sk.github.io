@@ -86,18 +86,18 @@ latest_posts:
     <img src="{{ '/assets/img/prof_pic.jpeg' | relative_url }}" alt="Portrait of Sambou KONE" loading="eager">
   </div>
   <div class="scholar-profile__copy">
-    <p>I am <strong>Sambou KONE</strong>, a PhD Research Scholar in Computer Engineering at Alliance School of Computing, Bangalore. My research focuses on cyber-physical systems, embodied AI, and autonomous decision-making, with an emphasis on building intelligent systems that can perceive, reason, and act reliably in real-world environments under uncertainty. I am particularly interested in the integration of learning, perception, and control for robust deployment in dynamic and physically grounded settings.</p>
+    <p>I am <strong>Sambou KONE</strong>, a PhD Research Scholar in Computer Engineering at Alliance University, School of Advanced Computing (ASAC), Bangalore. My research focuses on cyber-physical systems, embodied AI, and autonomous decision-making, with an emphasis on building intelligent systems that can perceive, reason, and act reliably in real-world environments under uncertainty. I am particularly interested in the integration of learning, perception, and control for robust deployment in dynamic and physically grounded settings.</p>
     <p class="scholar-profile__links"><a href="mailto:ksambouphd726@stu.alliance.edu.in">Email</a><a href="{{ '/docs/' | relative_url }}">Research</a><a href="{{ '/cv/' | relative_url }}">CV</a><a href="{{ '/publications/' | relative_url }}">Publications</a><a href="{{ '/projects/' | relative_url }}">Projects</a></p>
   </div>
 </div>
 
 ## Research focus
 
-Themes include cyber-physical systems, embodied AI, multimodal intelligence, edge and IoT, and autonomous systems in real-world settings. The full details — is on the <a href="{{ '/docs/' | relative_url }}">docs</a> page.
+Themes include cyber-physical systems, embodied AI, multimodal intelligence, edge and IoT, and autonomous systems in real-world settings. The full profile — organized by area, with links to publications and code — is on the <a href="{{ '/docs/' | relative_url }}">docs</a> page.
 
 ## Education
 
-**PhD, Computer Engineering** — Alliance School of Computing, Bangalore, 2026 to present
+**PhD, Computer Engineering** — Alliance University, School of Advanced Computing (ASAC), Bangalore, 2026 to present
 
 **B.Tech, Electronics & Communication Engineering** — Jain University × Texas Instruments, Bangalore, 2020–2024
 
