@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <rect width="600" height="900" fill="#17233a"/>
+  <rect x="38" y="38" width="524" height="824" rx="18" fill="#f4f1ea" stroke="#d7a640" stroke-width="12"/>
+  <text x="300" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#17233a">MAKING</text>
+  <text x="300" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#17233a">EMBEDDED</text>
+  <text x="300" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#17233a">SYSTEMS</text>
+  <circle cx="300" cy="500" r="112" fill="#d7a640"/>
+  <rect x="245" y="445" width="110" height="110" rx="12" fill="#17233a"/>
+  <g fill="#f4f1ea">
+    <circle cx="270" cy="470" r="8"/><circle cx="330" cy="470" r="8"/>
+    <circle cx="270" cy="530" r="8"/><circle cx="330" cy="530" r="8"/>
+  </g>
+  <text x="300" y="744" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#17233a">Elecia White</text>
+</svg>
