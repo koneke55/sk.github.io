@@ -1,10 +1,10 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Introduction to Robotics: Mechanics and Control | Sambou Kone </title> <meta name="author" content="Sambou Kone"> <meta name="description" content="Sambou Kone is a PhD Research Scholar working on cyber-physical systems, embodied AI, multimodal intelligence, and autonomous systems. "> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Introduction to Robotics | Sambou Kone </title> <meta name="author" content="Sambou Kone"> <meta name="description" content="Sambou Kone is a PhD Research Scholar working on cyber-physical systems, embodied AI, multimodal intelligence, and autonomous systems. "> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
   :root {
     --max-content-width: 930px;
   }
 </style> <link rel="stylesheet" href="/sk.github.io/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/sk.github.io/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/sk.github.io/assets/img/cps_favicon.png?v=97e87b5626fc2ef6feabbe1f8975591e"> <link rel="apple-touch-icon" href="/sk.github.io/assets/img/cps_apple_touch_icon.png?v=08ab8bc41ebe27d8d94bfad2d11fdbce"> <link rel="stylesheet" href="/sk.github.io/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://koneke55.github.io/sk.github.io/books/introduction_to_robotics/"> <script src="/sk.github.io/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/sk.github.io/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/sk.github.io/"> <span class="font-weight-bold">Sambou</span> Kone </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/docs/">docs </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/cv/">CV </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">submenus </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/sk.github.io/books/">bookshelf</a> <div class="dropdown-divider"></div> </div> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Introduction to Robotics: Mechanics and Control</h1> <p class="post-meta"> John J. Craig  ·  2017 </p> <p class="post-meta"> <i class="fa-solid fa-play fa-sm" style="color: var(--global-tip-block) !important"></i> <em>2026-12-03</em>  ·  <a target="_blank" href="https://www.pearson.com/en-us/subject-catalog/p/introduction-to-robotics-mechanics-and-control/P200000003304/9780133489798" rel="external nofollow noopener"><i class="fa-solid fa-cart-shopping"></i> </a> </p> <p class="post-tags"> <a href="/sk.github.io/books/2026"> <i class="fa-solid fa-calendar fa-sm"></i> 2026</a>  ·  <a href="/sk.github.io/books/tag/technical-reading"> <i class="fa-solid fa-hashtag fa-sm"></i> technical-reading</a>   <a href="/sk.github.io/books/tag/robotics"> <i class="fa-solid fa-hashtag fa-sm"></i> robotics</a>  ·  <a href="/sk.github.io/books/category/robotics"> <i class="fa-solid fa-tag fa-sm"></i> robotics</a>   <a href="/sk.github.io/books/category/engineering"> <i class="fa-solid fa-tag fa-sm"></i> engineering</a>   <a href="/sk.github.io/books/category/control-systems"> <i class="fa-solid fa-tag fa-sm"></i> control-systems</a>   <a href="/sk.github.io/books/category/textbook"> <i class="fa-solid fa-tag fa-sm"></i> textbook</a> </p> <hr> </header> <article> <figure> <img alt="Introduction to Robotics: Mechanics and Control cover" src="https://covers.openlibrary.org/b/isbn/9780133489798-L.jpg?default=false"> <figcaption> Cover of <em>Introduction to Robotics: Mechanics and Control</em> on the <a href="https://openlibrary.org/isbn/9780133489798" rel="external nofollow noopener" target="_blank">Open Library</a>. </figcaption> </figure> <br class="mobile-break" clear="right"> <h4> </h4> <p>A foundational robotics text covering spatial transformations, forward and inverse kinematics, robot dynamics, trajectory planning, and control.</p> </article> </div> <style>
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/sk.github.io/"> <span class="font-weight-bold">Sambou</span> Kone </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/docs/">docs </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/sk.github.io/cv/">CV </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">submenus </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/sk.github.io/books/">bookshelf</a> <div class="dropdown-divider"></div> </div> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Introduction to Robotics</h1> <p class="post-meta"> John J. Craig  ·  2017 </p> <p class="post-meta"> <i class="fa-solid fa-play fa-sm" style="color: var(--global-tip-block) !important"></i> <em>2026-12-03</em>  ·  <a target="_blank" href="https://github.com/sutechaor/robotic-books/blob/main/Introduction%20to%20Robotics-John%20J.%20Craig.pdf?raw=1" rel="external nofollow noopener"><i class="fa-solid fa-cart-shopping"></i> </a> </p> <p class="post-tags"> <a href="/sk.github.io/books/2026"> <i class="fa-solid fa-calendar fa-sm"></i> 2026</a>  ·  <a href="/sk.github.io/books/tag/technical-reading"> <i class="fa-solid fa-hashtag fa-sm"></i> technical-reading</a>   <a href="/sk.github.io/books/tag/robotics"> <i class="fa-solid fa-hashtag fa-sm"></i> robotics</a>  ·  <a href="/sk.github.io/books/category/robotics"> <i class="fa-solid fa-tag fa-sm"></i> robotics</a>   <a href="/sk.github.io/books/category/engineering"> <i class="fa-solid fa-tag fa-sm"></i> engineering</a>   <a href="/sk.github.io/books/category/control-systems"> <i class="fa-solid fa-tag fa-sm"></i> control-systems</a>   <a href="/sk.github.io/books/category/textbook"> <i class="fa-solid fa-tag fa-sm"></i> textbook</a> </p> <hr> </header> <article> <figure> </figure> <br class="mobile-break" clear="right"> <h4> </h4> <p>A foundational robotics text covering spatial transformations, forward and inverse kinematics, robot dynamics, trajectory planning, and control.</p> </article> </div> <style>
       .post article {
         display: flow-root;
       }
@@ -563,11 +563,51 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/sk.github.io/books/probabilistic_machine_learning/";
-            },},{id: "books-introduction-to-robotics-mechanics-and-control",
-          title: 'Introduction to Robotics: Mechanics and Control',
+            },},{id: "books-introduction-to-autonomous-robots",
+          title: 'Introduction to Autonomous Robots',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/sk.github.io/books/introduction_to_autonomous_robots/";
+            },},{id: "books-introduction-to-robotics",
+          title: 'Introduction to Robotics',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/sk.github.io/books/introduction_to_robotics/";
+            },},{id: "books-making-embedded-systems",
+          title: 'Making Embedded Systems',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/sk.github.io/books/making_embedded_systems/";
+            },},{id: "books-modern-robotics-mechanics-planning-and-control",
+          title: 'Modern Robotics: Mechanics, Planning, and Control',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/sk.github.io/books/modern_robotics/";
+            },},{id: "books-programming-robots-with-ros",
+          title: 'Programming Robots with ROS',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/sk.github.io/books/programming_robots_with_ros/";
+            },},{id: "books-robotics-modelling-planning-and-control",
+          title: 'Robotics: Modelling, Planning and Control',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/sk.github.io/books/robotics_modelling_planning_control/";
+            },},{id: "books-robotics-a-very-short-introduction",
+          title: 'Robotics: A Very Short Introduction',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/sk.github.io/books/robotics_very_short_introduction/";
+            },},{id: "books-ros-by-example-volume-i",
+          title: 'ROS by Example, Volume I',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/sk.github.io/books/ros_by_example_v1/";
+            },},{id: "books-ros-by-example-volume-ii",
+          title: 'ROS by Example, Volume II',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/sk.github.io/books/ros_by_example_v2/";
             },},{id: "news-a-simple-inline-announcement",
           title: 'A simple inline announcement.',
           description: "",
@@ -651,14 +691,14 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
+          window.open("mailto:%6B%73%61%6D%62%6F%75%70%68%64%37%32%36@%73%74%75.%61%6C%6C%69%61%6E%63%65.%65%64%75.%69%6E", "_blank");
         },
       },{
         id: 'social-inspire',
         title: 'Inspire HEP',
         section: 'Socials',
         handler: () => {
-          window.open("https://inspirehep.net/authors/1010907", "_blank");
+          window.open("https://inspirehep.net/authors/", "_blank");
         },
       },{
         id: 'social-rss',
@@ -672,14 +712,14 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
+          window.open("https://scholar.google.com/citations?user=DRjeWTkAAAAJ", "_blank");
         },
       },{
         id: 'social-custom_social',
         title: 'Custom_social',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.alberteinstein.com/", "_blank");
+          window.open("", "_blank");
         },
       },{
       id: 'light-theme',
