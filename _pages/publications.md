@@ -17,14 +17,16 @@ nav_order: 2
 		display: flex;
 		align-items: flex-start;
 		gap: 1rem;
+		margin-inline: 0;
 	}
 
 	.publications .bibliography .row > .col-sm-2.abbr {
 		box-sizing: border-box !important;
 		display: flex !important;
+		flex-direction: column;
 		flex: 0 0 96px !important;
 		align-items: center !important;
-		justify-content: center !important;
+		justify-content: flex-start !important;
 		max-width: 96px !important;
 		height: 120px !important;
 		min-height: 120px !important;
@@ -33,6 +35,39 @@ nav_order: 2
 		border-radius: 6px !important;
 		background: #fff !important;
 		box-shadow: 0 3px 8px rgba(17, 24, 39, 0.12) !important;
+		overflow: hidden;
+	}
+
+	.publications .bibliography .row > .col-sm-2.abbr > abbr {
+		box-sizing: border-box;
+		flex: 0 0 auto;
+		width: 100%;
+		margin: 0 0 4px !important;
+		overflow: hidden;
+		text-align: center;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.publications .bibliography .row > .col-sm-2.abbr > figure {
+		box-sizing: border-box;
+		display: flex !important;
+		flex: 1 1 0;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+		min-width: 0;
+		min-height: 0;
+		margin: 0 !important;
+		overflow: hidden;
+	}
+
+	.publications .bibliography .row > .col-sm-2.abbr > figure > picture {
+		display: flex;
+		width: 100%;
+		height: 100%;
+		align-items: center;
+		justify-content: center;
 	}
 
 	.publications .bibliography .row > .col-sm-8 {
@@ -40,14 +75,15 @@ nav_order: 2
 		max-width: none !important;
 		min-width: 0;
 		padding: 0 !important;
+		text-align: left;
 	}
 
 	.publications .bibliography .row img.preview {
 		box-sizing: border-box;
 		display: block !important;
-		width: 80px !important;
-		max-width: 80px !important;
-		height: 104px !important;
+		width: 100% !important;
+		max-width: 100% !important;
+		height: 100% !important;
 		margin: 0 !important;
 		padding: 0 !important;
 		border: 0 !important;
@@ -68,12 +104,6 @@ nav_order: 2
 			height: 112px !important;
 			min-height: 112px !important;
 			padding: 6px !important;
-		}
-
-		.publications .bibliography .row img.preview {
-			width: 72px !important;
-			max-width: 72px !important;
-			height: 96px !important;
 		}
 	}
 </style>

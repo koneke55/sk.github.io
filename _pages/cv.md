@@ -6,7 +6,7 @@ nav: true
 nav_order: 5
 ---
 
-<p><a href="{{ '/assets/pdf/Sambou_Kone_CV_2026.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Download CV (PDF)</a></p>
+<p><a href="{{ '/assets/pdf/Sambou_Kone_CV_General.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Download CV (PDF)</a></p>
 
 ## Profile
 

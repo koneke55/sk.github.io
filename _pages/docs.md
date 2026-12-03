@@ -77,7 +77,7 @@ My research addresses how learning-based systems can operate under **real-world 
 | -------- | ---- |
 | About | <a href="{{ '/' | relative_url }}">home</a> |
 | CV (web) | <a href="{{ '/cv/' | relative_url }}">cv</a> |
-| CV (PDF) | <a href="{{ '/assets/pdf/Sambou_Kone_CV_UT.pdf' | relative_url }}">Sambou_Kone_CV_UT.pdf</a> |
+| CV (PDF) | <a href="{{ '/assets/pdf/Sambou_Kone_CV_General.pdf' | relative_url }}">Sambou_Kone_CV_General.pdf</a> |
 | Publications | <a href="{{ '/publications/' | relative_url }}">publications</a> |
 | Projects | <a href="{{ '/projects/' | relative_url }}">projects</a> |
 | Code | <a href="{{ '/repositories/' | relative_url }}">repositories</a> · <a href="https://github.com/koneke55">GitHub</a> |
