@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <rect width="600" height="900" fill="#7a1f2b"/>
+  <rect x="38" y="38" width="524" height="824" rx="12" fill="#f7f2e8" stroke="#d8c7a3" stroke-width="10"/>
+  <text x="300" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#7a1f2b">ROBOTICS</text>
+  <text x="300" y="210" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#554a3a">A VERY SHORT INTRODUCTION</text>
+  <circle cx="300" cy="500" r="145" fill="#7a1f2b"/>
+  <circle cx="300" cy="450" r="46" fill="#f7f2e8"/>
+  <rect x="222" y="500" width="156" height="125" rx="24" fill="#f7f2e8"/>
+  <circle cx="260" cy="562" r="18" fill="#7a1f2b"/><circle cx="340" cy="562" r="18" fill="#7a1f2b"/>
+  <line x1="300" y1="404" x2="300" y2="330" stroke="#7a1f2b" stroke-width="16"/>
+  <text x="300" y="742" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#7a1f2b">Alan Winfield</text>
+</svg>

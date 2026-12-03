@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <rect width="600" height="900" fill="#dcefe8"/>
+  <rect x="30" y="30" width="540" height="840" rx="16" fill="#1f5146"/>
+  <path d="M0 760 C150 690 450 690 600 760 L600 900 L0 900 Z" fill="#79a99c"/>
+  <text x="300" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#fff">ROS</text>
+  <text x="300" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#dcefe8">BY EXAMPLE</text>
+  <text x="300" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#f0b44c">VOLUME II</text>
+  <circle cx="300" cy="510" r="150" fill="#f0b44c"/>
+  <circle cx="300" cy="510" r="105" fill="#1f5146"/>
+  <circle cx="300" cy="510" r="58" fill="#dcefe8"/>
+  <text x="300" y="755" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#fff">R. Patrick Goebel</text>
+</svg>
