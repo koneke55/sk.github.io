@@ -2,6 +2,7 @@
 layout: book-review
 title: "Introduction to Robotics"
 author: John J. Craig
+olid: OL28181066M
 categories: robotics engineering control-systems textbook
 tags: technical-reading robotics
 buy_link: https://github.com/sutechaor/robotic-books/blob/main/Introduction%20to%20Robotics-John%20J.%20Craig.pdf?raw=1

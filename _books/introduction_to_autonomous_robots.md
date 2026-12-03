@@ -2,6 +2,7 @@
 layout: book-review
 title: "Introduction to Autonomous Robots"
 author: Nikolaus Correll
+olid: OL31965027M
 categories: robotics autonomous-robots engineering textbook
 tags: technical-reading robotics autonomy
 buy_link: https://github.com/sutechaor/robotic-books/blob/main/Introduction%20to%20Autonomous%20Robots-Nikolaus%20Correll.pdf?raw=1
