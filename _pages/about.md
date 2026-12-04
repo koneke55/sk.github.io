@@ -111,6 +111,7 @@ I am interested in collaborations on embodied perception, multimodal learning, a
 
 <div style="margin: 3rem 0 2rem; padding: 2rem 0; border-top: 1px solid var(--global-divider-color); text-align: center;">
   <a href="https://clustrmaps.com/site/NqjxYks6RI5qJhOsgpnQUPEoBVgCdfRwf7qq2Hzk1MY" title="ClustrMaps visitor map" target="_blank" rel="noopener noreferrer">
-    <img src="https://www.clustrmaps.com/map_v2.png?d=NqjxYks6RI5qJhOsgpnQUPEoBVgCdfRwf7qq2Hzk1MY&amp;cl=ffffff" alt="Visitor map showing website visits around the world" loading="lazy" decoding="async" style="max-width: 100%; height: auto; border-radius: 8px;">
+    <img src="https://www.clustrmaps.com/map_v2.png?d=NqjxYks6RI5qJhOsgpnQUPEoBVgCdfRwf7qq2Hzk1MY&amp;cl=ffffff" alt="Visitor map showing website visits around the world" loading="lazy" decoding="async" style="max-width: 100%; height: auto; border-radius: 8px;" onerror="this.hidden = true;">
   </a>
+  <p style="margin: 0.75rem 0 0;"><a href="https://clustrmaps.com/site/NqjxYks6RI5qJhOsgpnQUPEoBVgCdfRwf7qq2Hzk1MY" target="_blank" rel="noopener noreferrer">Open visitor map</a></p>
 </div>
