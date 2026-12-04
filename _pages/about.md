@@ -4,7 +4,7 @@ title: about
 permalink: /
 subtitle: PhD Research Scholar · Computer Engineering
 
-selected_papers: true
+selected_papers: false
 social: false
 
 announcements:
@@ -109,9 +109,13 @@ See <a href="{{ '/cv/' | relative_url }}">CV</a> for the full academic and profe
 
 I am interested in collaborations on embodied perception, multimodal learning, and the real-world deployment of autonomous intelligent systems.
 
+<h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a></h2>
+
+{% include selected_papers.liquid %}
+
 <div style="margin: 3rem 0 2rem; padding: 2rem 0; border-top: 1px solid var(--global-divider-color); text-align: center;">
   <a href="https://mapmyvisitors.com/web/1c9uh" title="Visit tracker" target="_blank" rel="noopener noreferrer">
-    <img src="https://mapmyvisitors.com/map.png?d=vgMAX93l0ktqmgsxH8qcH3z3qDrLhSQ9t3jsXYu9J08&amp;cl=ffffff" alt="Visitor map showing visits around the world" loading="lazy" decoding="async" style="width: 100%; max-width: 360px; height: auto;">
+    <img src="https://mapmyvisitors.com/map.png?d=vgMAX93l0ktqmgsxH8qcH3z3qDrLhSQ9t3jsXYu9J08&amp;cl=ffffff" alt="Visitor map showing visits around the world" loading="lazy" decoding="async" style="width: 60px; max-width: 100%; height: auto;">
   </a>
   <p style="margin: 0.75rem 0 0;"><a href="https://mapmyvisitors.com/web/1c9uh" title="Open visitor map and statistics" target="_blank" rel="noopener noreferrer">Open visitor map</a></p>
 </div>
