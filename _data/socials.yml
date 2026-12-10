@@ -5,6 +5,7 @@ cv_pdf: /assets/pdf/Sambou_Kone_CV_General.pdf
 email: ksambouphd726@stu.alliance.edu.in # your email address
 inspirehep_id: # Inspire HEP author ID
 rss_icon: true # comment this line to hide the RSS icon
+orcid_id: 0009-0009-8302-4609 # your ORCID iD
 scholar_userid: DRjeWTkAAAAJ # your Google Scholar ID
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 # whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
